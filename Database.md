@@ -88,7 +88,7 @@ database
 │       |── lastname: <user-last-name>
 │       |── name: <user-full-name>
 │       |── notificationsettings
-│       |   └── emailapprove: <workflow notification email send setting [true or false]>
+│       |   └── emailon: <workflow notification email send setting [true or false]>
 │       |── responses
 │       |   └── <formid>
 │       |       └── <responseid>
